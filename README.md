@@ -220,17 +220,17 @@ Additional project documentation is available in the [`docs/`](docs/) directory:
 ## Application Screenshots
 
 ### Dashboard Overview
-![Dashboard Overview](screenshots/overview.png)
+![Dashboard Overview](screenshots/overview.jpg)
 
 ### Product Analysis
-![Product Analysis](screenshots/products.png)
+![Product Analysis](screenshots/products.jpg)
 
 ### Customer Insights
-![Customer Insights](screenshots/insights.png)
+![Customer Insights](screenshots/insights.jpg)
 
 ### Model Evaluation
-![Model Evaluation](screenshots/model.png)
+![Model Evaluation](screenshots/model.jpg)
 
 ### Customer Prediction
-![Customer Prediction](screenshots/prediction.png)
+![Customer Prediction](screenshots/prediction.jpg)
 
