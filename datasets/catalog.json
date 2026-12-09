@@ -1,0 +1,32 @@
+[
+  {
+    "file": "ecommerce_original.csv",
+    "name": "E-Commerce Original",
+    "description": "The original project dataset: 50 customer records with mixed-format purchase and browsing histories.",
+    "synthetic": false
+  },
+  {
+    "file": "fashion_lifestyle_400.csv",
+    "name": "Fashion & Lifestyle Store",
+    "description": "Online fashion retailer. Customers who spend longer on the site tend to spend more.",
+    "synthetic": true
+  },
+  {
+    "file": "electronics_marketplace_600.csv",
+    "name": "Electronics Marketplace",
+    "description": "Consumer electronics and gaming. Older customers and those browsing premium categories spend more.",
+    "synthetic": true
+  },
+  {
+    "file": "grocery_home_800.csv",
+    "name": "Grocery & Home Essentials",
+    "description": "High-frequency, low-ticket shopping. Browsing intensity and location drive customer value.",
+    "synthetic": true
+  },
+  {
+    "file": "boutique_pilot_120.csv",
+    "name": "Local Boutique Pilot",
+    "description": "Very small pilot dataset. Useful for seeing how conclusions behave when data is scarce.",
+    "synthetic": true
+  }
+]
